@@ -1,5 +1,7 @@
 # Pulse GitOps
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 GitOps infrastructure for the [Pulse platform](https://github.com/kunjexe/pulse-platform). This repo is the single source of truth for everything that runs in the cluster — Helm charts, ArgoCD applications, Terraform modules, and monitoring config.
 
 ## What's in here
